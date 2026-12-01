@@ -7,7 +7,7 @@ tags:
   - Julia
   - paper-management
 private: false
-updated_at: '2026-11-30T23:48:16+09:00'
+updated_at: '2026-12-01T14:23:14+09:00'
 id: 776d82cd84c58662d6ce
 organization_url_name: null
 slide: false
