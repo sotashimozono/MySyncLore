@@ -7,7 +7,7 @@ tags:
   - paper-management
   - Research
 private: false
-updated_at: '2026-12-04T19:55:02+09:00'
+updated_at: '2026-12-05T04:33:02+09:00'
 id: 3d073a33b0cabc2d19d9
 organization_url_name: null
 slide: false
